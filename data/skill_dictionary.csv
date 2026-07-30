@@ -1,0 +1,56 @@
+skill,category
+python,programming
+java,programming
+c++,programming
+c#,programming
+javascript,programming
+sql,databases
+mysql,databases
+postgresql,databases
+mongodb,databases
+sqlite,databases
+pandas,data handling
+numpy,data handling
+excel,data handling
+power bi,data handling
+tableau,data handling
+scikit-learn,machine learning
+tensorflow,machine learning
+pytorch,machine learning
+keras,machine learning
+machine learning,machine learning
+deep learning,machine learning
+nlp,nlp
+spacy,nlp
+transformers,nlp
+hugging face,nlp
+llm,ai
+rag,ai
+prompt engineering,ai
+opencv,computer vision
+cnn,computer vision
+yolo,computer vision
+computer vision,computer vision
+image processing,computer vision
+docker,cloud & devops
+kubernetes,cloud & devops
+aws,cloud & devops
+azure,cloud & devops
+gcp,cloud & devops
+git,tools
+github,tools
+linux,tools
+fastapi,backend
+flask,backend
+django,backend
+streamlit,tools
+rest api,backend
+apis,backend
+mlflow,machine learning
+statistics,data handling
+data visualization,data handling
+.net,programming
+html,programming
+css,programming
+react,programming
+node.js,programming
